@@ -1,0 +1,56 @@
+# ==========================================================================
+# Banca Services — backend settings (local PC with XAMPP)
+# Keep this file private. Never share it or upload it to GitHub.
+# ==========================================================================
+
+# ---------- server ----------
+PORT=5000
+# development on your PC, production on the live server
+NODE_ENV=development
+# Your website address. Used in emails, invoices, sitemap and payment returns.
+# Local: http://localhost:5000   Live: https://your-domain.com
+PUBLIC_URL=http://localhost:5000
+# Only needed if the website is hosted on a different domain from this backend (comma separated)
+CORS_ORIGINS=
+
+# ---------- database (XAMPP default: root with an empty password) ----------
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=
+DB_NAME=banca
+
+# ---------- login security ----------
+# Long random text, at least 32 characters. Changing it signs everyone out.
+JWT_SECRET=d7f94bfaa53827b39cf1c25d77749857beda01f2dece25cf03c5c34804ce6ef5323f7d9ca0a7e82b645dbe97ed728dc2
+JWT_EXPIRES_IN=12h
+
+# ---------- email (order emails, gift card codes, password resets) ----------
+# Leave SMTP_HOST empty to print emails in the terminal instead (handy for testing).
+# Gmail: SMTP_HOST=smtp.gmail.com, SMTP_PORT=587, SMTP_SECURE=false,
+#        SMTP_USER=your Gmail address, SMTP_PASS=a 16-character Google "App password"
+#        (Google Account → Security → 2-Step Verification → App passwords). Not your normal password.
+SMTP_HOST=
+SMTP_PORT=587
+SMTP_SECURE=false
+SMTP_USER=
+SMTP_PASS=
+MAIL_FROM=Banca Services <bancaservices26@gmail.com>
+# Where new-order / new-enquiry alerts are sent
+ADMIN_NOTIFY_EMAIL=bancaservices26@gmail.com
+
+# ---------- Razorpay ----------
+# Razorpay Dashboard → Account & Settings → API Keys → Generate Key.
+# (You can also enter these in Admin → Settings → Payments instead.)
+RAZORPAY_KEY_ID=
+RAZORPAY_KEY_SECRET=
+# Dashboard → Webhooks → add https://your-domain.com/api/payments/razorpay/webhook
+# (events: payment.captured, payment.failed) and put the secret you choose here.
+RAZORPAY_WEBHOOK_SECRET=
+
+# ---------- SabPaisa (optional) ----------
+SABPAISA_BASE_URL=https://staging-sb-merchant-api.sabpaisa.in
+SABPAISA_MERCHANT_ID=
+SABPAISA_API_KEY=
+SABPAISA_SECRET_KEY=
+SABPAISA_WEBHOOK_SECRET=
