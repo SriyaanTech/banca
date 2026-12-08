@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 116" role="img" aria-labelledby="brandtitle">
+<title id="brandtitle">Banca Services</title>
+<defs><linearGradient id="bl" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0D6FEA"/><stop offset="1" stop-color="#084AA6"/></linearGradient></defs>
+<g transform="translate(4 4)"><path fill="url(#bl)" d="M38 9H86C110 9 121 20 117 38C114 49 105 55 93 59C109 65 115 75 112 87C107 105 89 109 65 109H0L14 86H67C80 86 88 80 88 74C88 67 82 63 70 63H29L40 44H73C84 44 89 39 89 33C89 26 84 24 74 24H29Z"/><path fill="#FF5A12" d="M15 86C37 71 57 68 83 71C101 73 110 79 113 86C99 103 79 110 44 109H0Z"/><path fill="#FF5A12" d="M29 44H73C61 51 44 55 20 62Z"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="135" y="73" fill="#082B59" font-size="64" font-weight="800" letter-spacing="-2">Banca</text><text x="144" y="104" fill="#123B70" font-size="26" font-weight="600" letter-spacing="9">Services</text><path d="M132 95h10M363 95h41" stroke="#FF5A12" stroke-width="5" stroke-linecap="round"/></g></svg>

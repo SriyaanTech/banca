@@ -1,0 +1,9 @@
+
+/* Banca Blue admin, keeps original admin functionality untouched */
+:root{--indigo:#0B56AE;--indigo-dark:#092B5C;--saffron:#FF5A13;--line:#E3ECF7}
+body{background:#F5F9FF;font-family:"DM Sans",Inter,system-ui,sans-serif}
+.side,.side-logo{background:#092B5C}.side{border-color:#092B5C}
+.login{background:radial-gradient(circle at 17% 12%,#DDEEFF,transparent 44%),linear-gradient(135deg,#F4F9FF,#FFF4ED)}
+.login-box{border-radius:20px;box-shadow:0 24px 70px rgba(9,43,92,.12)}
+.btn{border-radius:10px}.top{background:#fff;border-bottom:1px solid #E7EDF7}
+.view{padding:32px}.login-box img{width:165px;height:auto}.side-logo img{max-width:100%;height:auto}
